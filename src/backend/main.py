@@ -9,6 +9,10 @@ import pytesseract
 from openai import OpenAI
 import json
 import io
+from dotenv import load_dotenv
+
+
+load_dotenv()
 
 # Initialize OpenAI client (you'll need an API key)
 client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
