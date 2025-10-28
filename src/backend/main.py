@@ -11,7 +11,6 @@ import json
 import io
 from dotenv import load_dotenv
 
-
 load_dotenv()
 
 # Initialize OpenAI client (you'll need an API key)
@@ -113,7 +112,7 @@ def extract_nutrition_with_ai(text: str) -> dict:
     
     try:
         response = client.chat.completions.create(
-            model="gpt-3.5-turbo",  # or "gpt-4" if available
+            model="gpt-4o-mini", 
             messages=[
                 {"role": "system", "content": "You are a nutrition data extraction expert. Extract only the information that is explicitly stated in the text."},
                 {"role": "user", "content": prompt}
